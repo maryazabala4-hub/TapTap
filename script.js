@@ -2,8 +2,8 @@
 
 // Dummy user accounts
 const dummyAccounts = [
-    { username: 'user', password: '1234', name: 'Jamaica Gilo' },
-    { username: 'admin', password: 'admin', name: 'Admin User' }
+    { username: 'user', password: '1234', name: 'Novy Ann Espiritu' },
+    { username: 'admin', password: 'admin', name: 'Administrator' }
 ];
 
 // Global state
@@ -266,3 +266,4 @@ function formatCurrency(amount) {
         currency: 'PHP'
     }).format(amount);
 }
+
